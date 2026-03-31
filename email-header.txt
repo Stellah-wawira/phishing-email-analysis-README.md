@@ -1,0 +1,18 @@
+Step 2 — Analyze the Email Header
+
+Tools Used
+- MXToolbox
+- Google Admin Toolbox Messageheader
+
+Received: from unknown (HELO mail.fake-domain.com) (185.225.69.45)
+ by company.com with SMTP;
+ 31 Fri, Mar 2026 09:15:23 -0500
+
+From: Microsoft Support <security-alert@m1crosoft-support.com>
+Reply-To: attacker@malicious-domain.ru
+Return-Path: attacker@malicious-domain.ru
+
+What to look for
+1.Suspicious Domain- microsoft spelt as m1crosoft
+2.Suspicious IP Adress-185.225.69.45
+3.Reply to mismatch - attacker@malicious-domain.ru
