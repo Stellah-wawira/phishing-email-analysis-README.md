@@ -1,0 +1,16 @@
+From: Microsoft Support <security-alert@m1crosoft-support.com>
+To: user@company.com
+Subject: Urgent: Verify Your Microsoft Account Immediately
+
+Dear User,
+
+We detected unusual login attempts on your Microsoft account.
+
+Please verify your account immediately to avoid suspension:
+
+http://microsoft-login-security-check.com
+
+Failure to verify within 24 hours will result in account suspension.
+
+Thank you,
+Microsoft Security Team
